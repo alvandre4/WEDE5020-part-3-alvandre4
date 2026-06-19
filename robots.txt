@@ -1,0 +1,12 @@
+# WEDE5020 POE Part 3 - Search Engine Optimization Parameters
+# Target: Bloem Bakery Operational Web Portal
+
+User-agent: *
+Allow: /
+
+# Exclude potential system assets or administrative directories if deployed
+Disallow: /js/config/
+Disallow: /tmp/
+
+# Define structural site catalog mapping reference point
+Sitemap: https://your-github-username.github.io/PART-2-ALVANDRE4/sitemap.xml

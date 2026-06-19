@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry | Bloem Bakery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">Bloem Bakery</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="enquiry.html" class="active">Enquiry</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+<section class="intro-section">
+    <h1>Product & Event Enquiry</h1>
+    <p class="subtitle">Submit custom order specifications or catering inventory requests below.</p>
+</section>
+<div class="form-container">
+    <section class="product-card">
+        <div class="product-info">
+            <form class="enquiry-form" action="#" method="GET">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="Your Name and Surname">
+                </div>
+                <div class="form-group">
+                    <label for="emailAddress">Email Address</label>
+                    <input type="email" id="emailAddress" name="emailAddress" required placeholder="name@domain.com">
+                </div>
+                <div class="form-group">
+                    <label for="category">Product Category Selection</label>
+                    <select id="category" name="category" required>
+                        <option value="" disabled selected>Choose an artisanal category...</option>
+                        <option value="sourdough">Sourdough Loaves</option>
+                        <option value="pastry">Laminated Viennoiserie Pastries</option>
+                        <option value="cakes">Bespoke Patisserie Celebration Cakes</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="details">Order Specification Details</label>
+                    <textarea id="details" name="details" rows="5" placeholder="Specify volume demands, dietary alignments, or aesthetic cake preferences..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit Order Parameters</button>
+            </form>
+        </div>
+    </section>
+</div>
+</main>
+<footer>
+    <p>&copy; 2026 Bloem Bakery. Engineered and Documented for the WEDE5020 Portfolio of Evidence.</p>
+</footer>
+</body>
+</html>
